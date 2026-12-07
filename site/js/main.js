@@ -48,6 +48,7 @@
     $$('.reveal').forEach(el => ro.observe(el));
   } else { $$('.reveal').forEach(el => el.classList.add('in')); }
 
+
   /* ---------- shared timing model (from the rendered audio demo) ---------- */
   const T = window.ASPIRE_DEMO_TIMING || null;
   function behindAt(t) {            // seconds behind live at listener time t

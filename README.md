@@ -98,10 +98,14 @@ any commit to the personal site, including one made by the sync itself, keeps it
 
 ## Rebuilding the audio sample
 
+The sample uses Kokoro, the same neural voice engine ASPIRE runs live
+(presenter `am_michael`, description `af_heart`). Needs Python 3.10 to 3.13 and the
+Kokoro model files (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) in
+`~/Projects/aspire-main/models/kokoro` or `$KOKORO_MODEL_DIR`.
+
 ```bash
-python3 -m venv .venv && .venv/bin/pip install numpy soundfile
-say -v Daniel  -r 172 -o presenter.aiff   -f scripts/demo_presenter.txt
-say -v Samantha -r 215 -o description.aiff -f scripts/demo_description.txt
+python3.12 -m venv .venv && .venv/bin/pip install kokoro-onnx==0.5.0 onnxruntime==1.25.1 soundfile numpy
+.venv/bin/python scripts/render_kokoro_voices.py am_michael af_heart 1.0 1.2   # presenter.wav, description.wav
 .venv/bin/python scripts/build_demo_audio.py      # writes *.wav and timing.json
 afconvert -f m4af -d aac -b 96000 with-aspire.wav    site/audio/with-aspire.m4a
 afconvert -f m4af -d aac -b 96000 without-aspire.wav site/audio/without-aspire.m4a
@@ -111,5 +115,5 @@ Then wrap `timing.json` as `window.ASPIRE_DEMO_TIMING = {...};` in
 `site/js/demo-timing.js`. The mixing script uses the production mixer's rules
 (0.3 s pause trigger, 2.5 s max hold, 1.0 to 1.5x pitch-preserving catch-up, 20 ms
 frames) so the "behind live" meter and the animation match the audio exactly.
-To use the real Kokoro voice instead of macOS `say`, render the two tracks with
-`tts_kokoro.py` from the ASPIRE repo and feed the WAVs to the same script.
+The presenter script keeps its `[[slnc ms]]` pause markup; the renderer turns those
+into real silences.

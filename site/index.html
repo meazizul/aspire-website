@@ -15,10 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=dev">
+<link rel="stylesheet" href="css/style.css?v=icorps2">
 <script>/* apply saved theme before paint to avoid a flash */(function(){try{var t=localStorage.getItem('aspire-theme');if(t&&t!=='system')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ASPIRE","url":"https://azizulhaque.me/aspire/","description":"Real-time AI slide descriptions for blind and low-vision audiences of live presentations.","founders":[{"@type":"Person","name":"Azizul Haque"},{"@type":"Person","name":"Jonggi Hong"}],"parentOrganization":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"},"email":"ahaque3@stevens.edu"}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://azizulhaque.me/aspire/#aspire","name":"ASPIRE","alternateName":"Accessible Slide Presentation via Intelligent Real-time Editing","url":"https://azizulhaque.me/aspire/","description":"Real-time AI slide descriptions for blind and low-vision audiences of live presentations.","founder":[{"@id":"https://azizulhaque.me/#person"},{"@type":"Person","name":"Jonggi Hong","affiliation":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"}}],"parentOrganization":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"},"email":"ahaque3@stevens.edu","sameAs":["https://github.com/meazizul/ASPIRE"]},{"@type":"Person","@id":"https://azizulhaque.me/#person","name":"Azizul Haque","url":"https://azizulhaque.me/","sameAs":["https://orcid.org/0009-0004-4081-7442","https://scholar.google.com/citations?user=ide-uKkAAAAJ","https://www.semanticscholar.org/author/2296643344","https://dl.acm.org/profile/99661734844","https://www.wikidata.org/wiki/Q142401859","https://github.com/meazizul","https://www.linkedin.com/in/meazizul/"],"affiliation":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"}},{"@type":"ScholarlyArticle","headline":"Enhancing Slide Presentation Accessibility for Blind and Low-Vision Audiences Through Delay-Buffered Editing","name":"Enhancing Slide Presentation Accessibility for Blind and Low-Vision Audiences Through Delay-Buffered Editing","datePublished":"2026-06-12","author":[{"@id":"https://azizulhaque.me/#person"},{"@type":"Person","name":"Jonggi Hong","affiliation":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"}}],"isPartOf":{"@type":"PublicationVolume","name":"Proceedings of the 2026 Designing Interactive Systems Conference (DIS '26)"},"publisher":{"@type":"Organization","name":"Association for Computing Machinery"},"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1145/3800645.3812965"},"url":"https://doi.org/10.1145/3800645.3812965","sameAs":"https://doi.org/10.1145/3800645.3812965","about":{"@id":"https://azizulhaque.me/aspire/#aspire"},"license":"https://creativecommons.org/licenses/by/4.0/"},{"@type":"ScholarlyArticle","headline":"ASPIRE: Accessible Slide Presentation via Intelligent Real-time Editing","name":"ASPIRE: Accessible Slide Presentation via Intelligent Real-time Editing","datePublished":"2026-10-24","author":[{"@id":"https://azizulhaque.me/#person"},{"@type":"Person","name":"Jonggi Hong","affiliation":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"}}],"isPartOf":{"@type":"PublicationVolume","name":"Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26)"},"publisher":{"@type":"Organization","name":"Association for Computing Machinery"},"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1145/3797867.3841220"},"url":"https://doi.org/10.1145/3797867.3841220","sameAs":"https://doi.org/10.1145/3797867.3841220","about":{"@id":"https://azizulhaque.me/aspire/#aspire"},"license":"https://creativecommons.org/licenses/by/4.0/"},{"@type":"ScholarlyArticle","headline":"Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study","name":"Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study","datePublished":"2025-10-22","author":[{"@id":"https://azizulhaque.me/#person"},{"@type":"Person","name":"Jonggi Hong","affiliation":{"@type":"CollegeOrUniversity","name":"Stevens Institute of Technology"}}],"isPartOf":{"@type":"PublicationVolume","name":"Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '25)"},"publisher":{"@type":"Organization","name":"Association for Computing Machinery"},"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1145/3663547.3759719"},"url":"https://doi.org/10.1145/3663547.3759719","sameAs":"https://doi.org/10.1145/3663547.3759719","about":{"@id":"https://azizulhaque.me/aspire/#aspire"}}]}
 </script>
 </head>
 <body>
@@ -61,6 +61,7 @@
         <li><a href="#demo">Hear it</a></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#research">Research</a></li>
+        <li><a href="#icorps">I-Corps</a></li>
         <li><a href="#market">Why now</a></li>
         <li><a href="#team">Team</a></li>
       </ul>
@@ -89,6 +90,7 @@
         <div class="hero-proof" aria-label="Highlights">
           <span class="pill">DIS 2026 · Best Paper Honorable Mention</span>
           <span class="pill">ASSETS 2026 demo</span>
+          <span class="pill">NSF I-Corps, Fall 2026</span>
           <span class="pill">Stevens Institute of Technology</span>
         </div>
       </div>
@@ -229,14 +231,14 @@
       <div class="demo-grid">
         <div class="ocard player">
           <div class="player-head"><h3>Without ASPIRE</h3><span class="pill">what a blind listener hears today</span></div>
-          <audio id="audio-without" controls preload="none" src="audio/without-aspire.m4a">Your browser cannot play this audio. <a href="audio/without-aspire.m4a">Download the clip.</a></audio>
+          <audio id="audio-without" controls preload="none" src="audio/without-aspire.m4a?v=k1">Your browser cannot play this audio. <a href="audio/without-aspire.m4a?v=k1">Download the clip.</a></audio>
           <details class="transcript"><summary>Transcript</summary>
             <p>So let's move on to the next slide. This is one of my favourite charts in the whole talk. What you're seeing here is the cost of solar electricity over the last ten years, and the trend is remarkable. In 2010, utility-scale solar cost about 38 cents per kilowatt-hour. By 2020, it was down to roughly 5 cents. That is an 87 percent drop in a single decade, faster than almost anyone predicted. And this is the point I really want you to take away: cost, not technology, is what changed the energy conversation. Once solar became the cheapest option on the table, the debate stopped being about whether, and started being about how fast. Keep that in mind, because the next slide looks at wind, and the story there is strikingly similar.</p>
           </details>
         </div>
         <div class="ocard player with">
           <div class="player-head"><h3>With ASPIRE</h3><span class="pill solid">slide described at the first pause</span></div>
-          <audio id="audio-with" controls preload="none" src="audio/with-aspire.m4a">Your browser cannot play this audio. <a href="audio/with-aspire.m4a">Download the clip.</a></audio>
+          <audio id="audio-with" controls preload="none" src="audio/with-aspire.m4a?v=k1">Your browser cannot play this audio. <a href="audio/with-aspire.m4a?v=k1">Download the clip.</a></audio>
           <div class="lag" aria-live="off"><span>Behind live</span><div class="lag-bar" aria-hidden="true"><i id="lag-fill"></i></div><b id="lag-val">0.0 s</b></div>
           <p class="small muted" id="lag-phase" aria-live="polite">press play</p>
           <details class="transcript"><summary>Transcript</summary>
@@ -246,7 +248,7 @@
           </details>
         </div>
       </div>
-      <p class="demo-note">About this sample: the insertion point and the catch-up were computed with the production mixer's algorithm and July 2026 settings (0.3 s pause trigger, 2.5 s maximum hold, 1.0–1.5× pitch-preserving catch-up). The voices are synthetic stand-ins so that no real lecture is redistributed; in live use the description is written by Claude Haiku from the actual slide and spoken by the on-device Kokoro voice.</p>
+      <p class="demo-note">About this sample: the insertion point and the catch-up were computed with the production mixer's algorithm and July 2026 settings (0.3 s pause trigger, 2.5 s maximum hold, 1.0–1.5× pitch-preserving catch-up). Both voices come from Kokoro, the same on-device neural voice engine ASPIRE uses live; the presenter is a stand-in so that no real lecture or study participant is recorded. In live use the description is written by Claude Haiku from the actual slide.</p>
     </div>
   </section>
 
@@ -300,7 +302,7 @@
           <h3>Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study</h3>
           <p>Four blind and low-vision participants watched talks whose slide descriptions were inserted by hand. The study established what listeners want described, how long descriptions should be, and where in the talk they should land.</p>
           <p class="result">Result: the design requirements behind everything that followed.</p>
-          <a class="more" href="https://azizulhaque.me/ICLAB/">Lab publications →</a>
+          <a class="more" href="https://doi.org/10.1145/3663547.3759719">Read the paper (ACM DL) →</a>
         </article>
         <article class="ocard pub reveal">
           <div class="venue"><span class="pill">DIS 2026</span><span class="pill">Full paper</span><span class="pill solid">Best Paper Honorable Mention</span></div>
@@ -321,6 +323,32 @@
     </div>
   </section>
 
+  <!-- ============ I-CORPS ============ -->
+  <section id="icorps" aria-labelledby="icorps-h">
+    <div class="wrap">
+      <div class="ocard icorps reveal">
+        <div class="icorps-text">
+          <span class="eyebrow">NSF I-Corps · Fall 2026</span>
+          <h2 id="icorps-h">Tested with the people who would use it</h2>
+          <p class="lede">Team ASPIRE completed the National Science Foundation's I-Corps Regional Program at Stevens Institute of Technology, run with the New York I-Corps Hub. I-Corps trains research teams to take their work out of the lab and test it with real customers.</p>
+          <div class="icorps-stats" aria-label="I-Corps in numbers">
+            <div><b>24</b><span>customer-discovery interviews</span></div>
+            <div><b>3</b><span>weeks</span></div>
+          </div>
+          <p>We spoke with blind and low-vision professionals and students, university disability-services offices, event organizers and an assistive-technology company. What we heard moved ASPIRE's first focus from classrooms to live meetings, webinars and conferences.</p>
+          <ul class="icorps-team">
+            <li><b>Azizul Haque</b> · Entrepreneurial Lead</li>
+            <li><b>Dr. Jonggi Hong</b> · Technical Lead</li>
+          </ul>
+          <a class="more" href="assets/nsf-icorps-fall-2026.jpg">View the completion certificate →</a>
+        </div>
+        <a class="icorps-cert" href="assets/nsf-icorps-fall-2026.jpg" aria-label="Open the NSF I-Corps completion certificate">
+          <img src="assets/nsf-icorps-fall-2026.jpg" alt="Certificate from the New York I-Corps Hub and the National Science Foundation: Azizul Haque of Team ASPIRE has successfully completed all requirements of the Stevens Institute of Technology Regional I-Corps Program, Fall 2026." width="1800" height="1391" loading="lazy">
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ JOURNEY ============ -->
   <section id="journey" aria-labelledby="journey-h">
     <div class="wrap">
@@ -334,6 +362,7 @@
         <li class="reveal"><span class="when">May 2026</span><h3>It goes live</h3><p>First real-time version: native macOS capture, Claude Haiku vision, an on-device voice, and WebRTC streaming to phones. The reference implementation is published on GitHub under a noncommercial license.</p></li>
         <li class="reveal"><span class="when">July 2026</span><h3>Latency drops from 30 seconds to 4</h3><p>An instrumented measurement campaign finds the real bottleneck in the audio pipeline, not the AI model. Pitch-preserving catch-up, WebRTC-by-default and deadline pacing bring the median delay to 4 s with zero dropouts. The system is then deployed in a live field study at an international HCI conference with twelve blind and low-vision participants.</p></li>
         <li class="reveal"><span class="when">October 2026</span><h3>Demonstrated at ASSETS 2026</h3><p>The real-time system is presented to the accessibility research community in Portugal. Pilot recall: 16.7% to 91.7%.</p></li>
+        <li class="reveal"><span class="when">Fall 2026</span><h3>NSF I-Corps</h3><p>Team ASPIRE completes the National Science Foundation's I-Corps Regional Program at Stevens: 24 customer interviews in three weeks, which shifted the first market from classrooms to live meetings, webinars and conferences.</p></li>
         <li class="reveal now"><span class="when">Now</span><h3>From research system to product</h3><p>We are forming the company, lining up university and conference pilots, and raising a pre-seed round to build the one-click product and the integrations customers ask for.</p></li>
       </ol>
     </div>
@@ -417,6 +446,7 @@
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Working real-time system today, source-available reference implementation (free for research, commercial rights retained), measured 4 s median delay</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Three peer-reviewed studies, a Best Paper Honorable Mention, and a live field study under review</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Completed NSF I-Corps: 24 customer-discovery interviews with listeners, universities, event organizers and industry</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Regulatory tailwind: ADA Title II web rule and the European Accessibility Act</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Founding team that did the research and wrote the code</span></li>
           </ul>
@@ -438,7 +468,7 @@
     <p class="foot-tag">Every slide, spoken. Live.</p>
     <div class="foot-cols">
       <div><h3>Product</h3><ul><li><a href="#how">How it works</a></li><li><a href="#demo">Hear it</a></li><li><a href="#results">Results</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
-      <div><h3>Research</h3><ul><li><a href="https://doi.org/10.1145/3800645.3812965">DIS 2026 paper</a></li><li><a href="https://doi.org/10.1145/3797867.3841220">ASSETS 2026 demo</a></li><li><a href="https://github.com/meazizul/ASPIRE">Source code</a></li><li><a href="https://azizulhaque.me/ICLAB/">Interactive Computing Lab</a></li></ul></div>
+      <div><h3>Research</h3><ul><li><a href="https://doi.org/10.1145/3800645.3812965">DIS 2026 paper</a></li><li><a href="https://doi.org/10.1145/3797867.3841220">ASSETS 2026 demo</a></li><li><a href="https://doi.org/10.1145/3663547.3759719">ASSETS 2025 study</a></li><li><a href="https://github.com/meazizul/ASPIRE">Source code</a></li><li><a href="https://azizulhaque.me/ICLAB/">Interactive Computing Lab</a></li></ul></div>
       <div><h3>Company</h3><ul><li><a href="#team">Team</a></li><li><a href="#investors">For investors</a></li><li><a href="mailto:ahaque3@stevens.edu?subject=ASPIRE">Contact</a></li></ul></div>
       <div><h3>Accessibility</h3><ul><li>This site is designed to WCAG 2.2 AA: keyboard navigable, screen-reader labelled, light, dark and high-contrast modes, reduced motion respected, and every chart has a table view.</li><li><a href="mailto:ahaque3@stevens.edu?subject=ASPIRE%20website%20accessibility">Report an accessibility issue</a></li></ul></div>
     </div>
@@ -448,7 +478,7 @@
   </div>
 </footer>
 
-<script src="js/demo-timing.js?v=dev"></script>
-<script src="js/main.js?v=dev"></script>
+<script src="js/demo-timing.js?v=icorps2"></script>
+<script src="js/main.js?v=icorps2"></script>
 </body>
 </html>

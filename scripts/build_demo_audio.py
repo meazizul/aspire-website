@@ -32,7 +32,7 @@ def load(path):
         d = np.interp(x, np.arange(len(d)), d).astype(np.float32)
     return d
 
-pres = load('presenter.aiff'); desc = load('description.aiff')
+pres = load('presenter.wav'); desc = load('description.wav')
 pres *= 0.9 / max(1e-6, np.abs(pres).max()); desc *= 0.9 / max(1e-6, np.abs(desc).max())
 # small lead-in/out silence for the description so it never clips the speaker
 desc = np.concatenate([np.zeros(int(0.15*SR), np.float32), desc, np.zeros(int(0.25*SR), np.float32)])
