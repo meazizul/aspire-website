@@ -1,7 +1,7 @@
 # ASPIRE website
 
 Investor-facing website for **ASPIRE** (Accessible Slide Presentation via Intelligent
-Real-time Editing), live at **https://azizulhaque.me/aspire/**.
+Real-time Editing), live at **https://aspirelive.io**.
 
 Plain HTML, CSS and JavaScript. No build step, no framework, no dependencies to
 install. Open `site/index.html` in a browser to preview, or run
@@ -18,11 +18,10 @@ site/                 everything that is published
   audio/              the "with / without ASPIRE" sample clips (AAC .m4a)
   assets/             logo and favicon (SVG)
 scripts/
-  deploy-local.sh     publish site/ to azizulhaque.me/aspire from your machine
   build_demo_audio.py rebuilds audio/ and js/demo-timing.js from two voice tracks
   demo_presenter.txt  presenter script used for the sample (macOS `say` markup)
   demo_description.txt the slide description spoken in the sample
-.github/workflows/deploy.yml  automatic publish on push (needs a one-time secret, see below)
+.github/workflows/pages.yml   automatic publish to GitHub Pages on every push to main
 ```
 
 ## Design
@@ -66,35 +65,22 @@ Every published number on the page traces to one of:
 
 ## Deployment
 
-The site is served by GitHub Pages from the `aspire/` folder of the
-`meazizul/meazizul.github.io` repository (the repo behind azizulhaque.me). Pages
-project paths are case-sensitive and the name `aspire` is already taken by the code
-repo `meazizul/ASPIRE`, so the site is copied into the user-site repo instead of
-being its own Pages project. Two ways to publish:
-
-**A. From your machine (no setup):**
+The site is served by GitHub Pages from this repository at **https://aspirelive.io**
+(custom domain set in Settings > Pages; DNS is managed at Hostinger, where the domain
+is registered). `.github/workflows/pages.yml` publishes the `site/` folder on every
+push to `main` and stamps the CSS/JS links with the commit hash. Nothing else to do:
+push to `main` and the change is live in a minute or two. To publish by hand:
 
 ```bash
-./scripts/deploy-local.sh
+gh workflow run pages.yml --repo meazizul/aspire-website
 ```
 
-**B. Automatically (already set up, nothing to do):**
+DNS records for the domain: four `A` records for `@` pointing to GitHub Pages
+(185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `CNAME`
+for `www` pointing to `meazizul.github.io`.
 
-The personal-site repo `meazizul/meazizul.github.io` has a workflow,
-`.github/workflows/sync-aspire.yml`, that runs every 15 minutes and on demand.
-It clones this public repo, copies `site/` into its `aspire/` folder, stamps the
-CSS/JS links with the commit hash, and commits if anything changed. GitHub Pages
-then rebuilds the site. So a push to `main` here is live within about 15 minutes
-with no further action. To publish immediately instead of waiting, run option A,
-or trigger the sync by hand:
-
-```bash
-gh workflow run sync-aspire.yml --repo meazizul/meazizul.github.io
-```
-
-The sync uses only GitHub's built-in token, so there are no keys or secrets to
-manage. (GitHub pauses scheduled workflows in repos with no commits for 60 days;
-any commit to the personal site, including one made by the sync itself, keeps it active.)
+The old address, https://azizulhaque.me/aspire/, is a redirect page in the
+`meazizul/meazizul.github.io` repository that sends visitors here.
 
 ## Rebuilding the audio sample
 

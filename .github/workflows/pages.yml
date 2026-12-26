@@ -1,0 +1,28 @@
+# Publishes site/ to GitHub Pages (https://aspirelive.io) on every push to main.
+# Manual trigger: gh workflow run pages.yml --repo meazizul/aspire-website
+name: Deploy site to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stamp CSS/JS links with the commit hash so browsers fetch fresh copies
+        run: sed -i -E "s/\?v=[A-Za-z0-9]+/?v=${GITHUB_SHA::7}/g" site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
