@@ -1,6 +1,7 @@
 /* ASPIRE website — progressive enhancement only. The page is fully readable
    without JavaScript; this file adds the theme switcher, mobile nav, the
-   mechanism animation, the audio lag meter, and the SVG charts. */
+   demo video's jump buttons, the mechanism animation, the audio lag meter,
+   and the SVG charts. */
 (function () {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
@@ -186,6 +187,22 @@
       { label: 'Slide change → spoken', sub: 'stability window + vision + TTS + pause wait', before: 12.4, after: 8.2 },
     ]
   });
+
+  /* ---------- demo video: "Play from ..." buttons ---------- */
+  const video = $('#demo-video');
+  if (video) {
+    $$('button[data-seek]').forEach(b => b.addEventListener('click', () => {
+      const t = parseFloat(b.dataset.seek);
+      const go = () => { video.currentTime = t; const p = video.play(); if (p && p.catch) p.catch(() => {}); };
+      if (video.readyState >= 1) go();
+      else { video.addEventListener('loadedmetadata', go, { once: true }); video.load(); }
+      video.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
+    }));
+    // one thing playing at a time: starting the video stops the audio samples, and the reverse
+    const clips = $$('audio');
+    video.addEventListener('play', () => clips.forEach(a => a.pause()));
+    clips.forEach(a => a.addEventListener('play', () => video.pause()));
+  }
 
   /* ---------- footer year ---------- */
   const y = $('#year'); if (y) y.textContent = new Date().getFullYear();

@@ -1,0 +1,265 @@
+{
+ "seconds": 128.6,
+ "intro": "This is Aspire, running on a short sample talk. You will hear two voices: the presenter, and Aspire, describing each new slide in the presenter's next pause.",
+ "outro": "That was Aspire. Every slide, spoken, live. Learn more at aspire live, dot I O.",
+ "note": "Recorded from the running system. The talk, the presenter's voice and every figure in it were made up for this demonstration.",
+ "main_starts": 9.93,
+ "captions": [
+  {
+   "who": "presenter",
+   "text": "Good afternoon everyone, and thank you for joining.",
+   "start": 11.82,
+   "end": 14.96
+  },
+  {
+   "who": "presenter",
+   "text": "Today I want to walk you through our first year.",
+   "start": 15.9,
+   "end": 18.34
+  },
+  {
+   "who": "aspire",
+   "slide": 1,
+   "text": "Slide 1. Riverton Bike Share. What we learned in year one. Annual review, December 2026.",
+   "start": 18.72,
+   "end": 23.14
+  },
+  {
+   "who": "presenter",
+   "text": "We will look at where people rode,",
+   "start": 23.16,
+   "end": 24.36
+  },
+  {
+   "who": "presenter",
+   "text": "how the year unfolded,",
+   "start": 24.62,
+   "end": 25.48
+  },
+  {
+   "who": "presenter",
+   "text": "and what we are planning next.",
+   "start": 25.76,
+   "end": 26.82
+  },
+  {
+   "who": "presenter",
+   "text": "I will keep it short, so there is time for questions.",
+   "start": 27.12,
+   "end": 29.34
+  },
+  {
+   "who": "presenter",
+   "text": "So, let's start with where people rode.",
+   "start": 32.12,
+   "end": 34.16
+  },
+  {
+   "who": "presenter",
+   "text": "Take a look at this chart.",
+   "start": 35.14,
+   "end": 36.24
+  },
+  {
+   "who": "aspire",
+   "slide": 2,
+   "text": "Slide 2. Rides by district, 2026. A bar chart compares rides across three districts: University leads at 52,000, Downtown at 41,000, and Harbor at 17,000.",
+   "start": 36.74,
+   "end": 45.84
+  },
+  {
+   "who": "presenter",
+   "text": "As you can see,",
+   "start": 45.86,
+   "end": 46.6
+  },
+  {
+   "who": "presenter",
+   "text": "this district is far ahead of the others,",
+   "start": 46.88,
+   "end": 48.36
+  },
+  {
+   "who": "presenter",
+   "text": "and this one over here is well behind.",
+   "start": 48.66,
+   "end": 50.12
+  },
+  {
+   "who": "presenter",
+   "text": "We think that gap comes down to one thing:",
+   "start": 50.48,
+   "end": 51.96
+  },
+  {
+   "who": "presenter",
+   "text": "how close the stations are to each other.",
+   "start": 52.12,
+   "end": 53.68
+  },
+  {
+   "who": "presenter",
+   "text": "Where the next station is a short walk away,",
+   "start": 53.82,
+   "end": 55.52
+  },
+  {
+   "who": "presenter",
+   "text": "people ride.",
+   "start": 55.82,
+   "end": 56.42
+  },
+  {
+   "who": "presenter",
+   "text": "Where it is a long walk,",
+   "start": 56.64,
+   "end": 57.8
+  },
+  {
+   "who": "presenter",
+   "text": "they take the car.",
+   "start": 58.22,
+   "end": 59.22
+  },
+  {
+   "who": "presenter",
+   "text": "So that is the first lesson of the year.",
+   "start": 60.14,
+   "end": 62.56
+  },
+  {
+   "who": "presenter",
+   "text": "Now look at how the year unfolded.",
+   "start": 65.58,
+   "end": 67.52
+  },
+  {
+   "who": "presenter",
+   "text": "This is rides per month.",
+   "start": 68.38,
+   "end": 69.8
+  },
+  {
+   "who": "aspire",
+   "slide": 3,
+   "text": "Slide 3. Rides per month, 2026. A line graph shows monthly bike share rides climbing from 5,200 in January to a peak of 21,400 in July.",
+   "start": 70.7,
+   "end": 79.0
+  },
+  {
+   "who": "presenter",
+   "text": "The shape of this line is what surprised us most.",
+   "start": 79.02,
+   "end": 81.08
+  },
+  {
+   "who": "presenter",
+   "text": "It climbs steadily,",
+   "start": 81.44,
+   "end": 82.08
+  },
+  {
+   "who": "presenter",
+   "text": "peaks right here in the middle,",
+   "start": 82.4,
+   "end": 83.32
+  },
+  {
+   "who": "presenter",
+   "text": "and then falls away faster than we expected.",
+   "start": 83.54,
+   "end": 85.16
+  },
+  {
+   "who": "presenter",
+   "text": "By the end of the year,",
+   "start": 85.54,
+   "end": 86.3
+  },
+  {
+   "who": "presenter",
+   "text": "we are back where we started.",
+   "start": 86.52,
+   "end": 87.52
+  },
+  {
+   "who": "presenter",
+   "text": "So the weather matters far more than we had assumed.",
+   "start": 87.78,
+   "end": 89.6
+  },
+  {
+   "who": "presenter",
+   "text": "And that shapes everything we do next.",
+   "start": 90.0,
+   "end": 91.64
+  },
+  {
+   "who": "presenter",
+   "text": "Which brings me to the plan for next year.",
+   "start": 94.5,
+   "end": 96.76
+  },
+  {
+   "who": "presenter",
+   "text": "There are three things on this list.",
+   "start": 97.5,
+   "end": 99.22
+  },
+  {
+   "who": "aspire",
+   "slide": 4,
+   "text": "Slide 4. Plan for 2027. Three initiatives: 40 new stations, 300 electric bikes, and half-price winter pass, targeting 200,000 rides in 2027.",
+   "start": 99.7,
+   "end": 108.34
+  },
+  {
+   "who": "presenter",
+   "text": "We are taking them in order,",
+   "start": 108.36,
+   "end": 109.44
+  },
+  {
+   "who": "presenter",
+   "text": "and the first one is already funded.",
+   "start": 109.72,
+   "end": 111.0
+  },
+  {
+   "who": "presenter",
+   "text": "The second should help with the hills,",
+   "start": 111.34,
+   "end": 112.36
+  },
+  {
+   "who": "presenter",
+   "text": "and the third with the cold months.",
+   "start": 112.7,
+   "end": 113.84
+  },
+  {
+   "who": "presenter",
+   "text": "If we get all three right,",
+   "start": 114.2,
+   "end": 115.08
+  },
+  {
+   "who": "presenter",
+   "text": "I think the target at the bottom is realistic.",
+   "start": 115.4,
+   "end": 117.04
+  },
+  {
+   "who": "presenter",
+   "text": "Thank you for listening.",
+   "start": 117.52,
+   "end": 118.26
+  },
+  {
+   "who": "presenter",
+   "text": "I am happy to take questions.",
+   "start": 118.66,
+   "end": 119.98
+  }
+ ]
+}

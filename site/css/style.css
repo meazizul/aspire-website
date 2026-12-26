@@ -259,6 +259,18 @@ details summary { cursor: pointer; font-weight: 600; color: var(--brand); }
 .lag b { font-family: var(--mono); color: var(--ink); min-width: 7ch; text-align: right; }
 .demo-note { font-size: .85rem; color: var(--muted); margin-top: 1rem; max-width: 80ch; }
 
+/* ---------- demo video ---------- */
+.video-card { padding: clamp(.6rem, 1.6vw, 1.1rem); }
+.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--r-img); background: #100C08; }
+.video-points { list-style: none; margin: 1.2rem 0 0; padding: 0 clamp(.2rem, 1vw, .8rem); display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+@media (max-width: 880px) { .video-points { grid-template-columns: 1fr; } }
+.video-points p { margin: .55rem 0 0; color: var(--ink-2); font-size: .95rem; }
+.seek { font: inherit; font-size: .9rem; font-weight: 700; color: var(--ink); background: transparent; border: 2px solid var(--amber); border-radius: 9999px; padding: .3rem .9rem; cursor: pointer; }
+.seek:hover { background: var(--amber); color: var(--amber-ink); }
+.video-card .transcript { margin: 1.2rem clamp(.2rem, 1vw, .8rem) .4rem; }
+.video-card .transcript summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.video-card .transcript[open] summary { margin-bottom: .8rem; }
+
 /* ---------- charts ---------- */
 .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
 @media (max-width: 960px) { .charts { grid-template-columns: 1fr; } }
@@ -343,7 +355,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--brand); }
 .person .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .9rem; }
 .lab-note { margin-top: 1rem; padding: 1.1rem 1.3rem; border-radius: var(--r-card); background: var(--surface-2); font-size: .95rem; color: var(--ink-2); }
 
-/* ---------- investors ---------- */
+/* ---------- contact (two-column card) ---------- */
 .invest { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; align-items: center; }
 @media (max-width: 880px) { .invest { grid-template-columns: 1fr; } }
 .invest ul { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; gap: .7rem; }

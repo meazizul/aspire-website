@@ -1,6 +1,6 @@
 # ASPIRE website
 
-Investor-facing website for **ASPIRE** (Accessible Slide Presentation via Intelligent
+Website for **ASPIRE** (Accessible Slide Presentation via Intelligent
 Real-time Editing), live at **https://aspirelive.io**.
 
 Plain HTML, CSS and JavaScript. No build step, no framework, no dependencies to
@@ -16,11 +16,13 @@ site/                 everything that is published
   js/main.js          theme switcher, mobile nav, mechanism animation, lag meter, charts
   js/demo-timing.js   generated timing data for the audio demo (do not edit by hand)
   audio/              the "with / without ASPIRE" sample clips (AAC .m4a)
+  video/              the demonstration video (MP4) and its poster image
   assets/             logo and favicon (SVG)
 scripts/
   build_demo_audio.py rebuilds audio/ and js/demo-timing.js from two voice tracks
   demo_presenter.txt  presenter script used for the sample (macOS `say` markup)
   demo_description.txt the slide description spoken in the sample
+  demo_video/         the made-up talk, the recording and the renderer for the video
 .github/workflows/pages.yml   automatic publish to GitHub Pages on every push to main
 ```
 
@@ -38,25 +40,29 @@ surfaces. Every chart also has a table view (the Chart / Table toggle).
 ## Editing content
 
 Everything is in `site/index.html`, in page order: hero, benefits, impact numbers,
-how it works, audio demo, results, research, journey, why now, roadmap, team,
-investors, footer. Search for the section comment (for example `<!-- ============ TEAM`).
+demo video, how it works, audio demo, results, research, I-Corps, what we have done so
+far, why now, roadmap, team, contact, footer. Search for the section comment (for
+example `<!-- ============ TEAM`).
+
+The page is written for anyone we point at it: people who run talks, blind and
+low-vision listeners, universities, event organisers and researchers. It says what
+ASPIRE is, shows it working, and lists what has been done so far. There is no investor
+section.
 
 Things you will probably want to change first:
 
-- **Investor section** (`#investors`): round size, use of funds, and whether to link a
-  deck PDF instead of the mailto button.
-- **Team photos**: replace the `<div class="avatar">AH</div>` placeholders with
-  `<div class="avatar"><img src="assets/azizul.jpg" alt=""></div>` and add the files.
-- **Roadmap**: the three phases are a draft; keep what you commit to.
+- **Contact section** (`#contact`): who should write to us and about what.
+- **Roadmap**: the three phases follow the order decided in December 2026 (web version,
+  then Mac and Windows apps, then phone apps); keep what you commit to.
 - **Hero visual**: the phone mock-up can be swapped for a real photo of a live session
   (a `<img>` inside `.hero-visual`, ideally 4:5, at least 1000 px wide).
 
 ### What is deliberately *not* on the site
 
-The CHI 2027 field-study results (comprehension 27.8% to 94.4%, 12/12 preference,
-0.58 s median delay) are **not** published here because the paper is under anonymous
-review. The page says only that a live field study was run and is under review. Add
-the numbers to `#impact`, `#results` and `#research` once the paper is accepted.
+The results of the live field study (twelve blind and low-vision participants at an
+international conference, 2026) are **not** published here because that article is not
+out yet. The page says only that the study was run. Add its numbers to `#impact`,
+`#results` and `#research` once the article is published.
 
 Every published number on the page traces to one of:
 - DIS 2026 paper, DOI 10.1145/3800645.3812965 (comprehension 50.0% to 88.9%, n = 12)
@@ -103,3 +109,35 @@ Then wrap `timing.json` as `window.ASPIRE_DEMO_TIMING = {...};` in
 frames) so the "behind live" meter and the animation match the audio exactly.
 The presenter script keeps its `[[slnc ms]]` pause markup; the renderer turns those
 into real silences.
+
+## Rebuilding the demonstration video
+
+`site/video/aspire-demo.mp4` is a recording of the real system on a made-up talk. The
+talk (four slides drawn with Pillow, a presenter script spoken by a Kokoro voice) is in
+`scripts/demo_video/talk.py`; "Riverton" and every figure in it are invented so that no
+real lecture or person is recorded.
+
+1. **Record.** The talk is played into a running ASPIRE server exactly as the sharing
+   page would send it, and one listener's sound and events are saved. This step needs
+   the ASPIRE code and its API key, and lives with that code
+   (`tests/record_demo.py talk.py out_dir`). Its output for the published video is kept
+   in `scripts/demo_video/recording/`: `heard.flac` (what the listener received) and
+   `recording.json` (slide changes, each description with its start and end, and the
+   listener's distance behind live twice a second).
+2. **Align.** `align.py` runs a speech recognizer over the recording to find when each
+   presenter sentence is heard, and writes `captions.json`. It also reports how many of
+   the script's words are in the recording (262 of 262 for the published video).
+3. **Render.** `render.py` draws the frames and encodes the video with ffmpeg. The sound
+   of the main part is the recording, changed only in overall loudness; the opening and
+   closing narration is added.
+
+```bash
+cd scripts/demo_video
+ffmpeg -i recording/heard.flac recording/heard.wav
+python align.py recording                      # needs faster-whisper, scipy
+python render.py recording ../../site/video/aspire-demo.mp4 ../../site/video/aspire-demo-poster.jpg
+```
+
+`render.py` also writes `recording/video.json` with every caption's time in the finished
+video. The transcript and the three "Play from" buttons in `site/index.html` (`#watch`)
+use those times, so update them if the video is rebuilt from a new recording.
