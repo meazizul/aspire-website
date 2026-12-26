@@ -43,7 +43,7 @@ RED = (232, 72, 60)
 INTRO = ("This is Aspire, running on a short sample talk. You will hear two voices: "
          "the presenter, and Aspire, describing each new slide in the presenter's next pause.")
 OUTRO = "That was Aspire. Every slide, spoken, live. Learn more at aspire live, dot I O."
-NARRATOR = "bf_emma"
+NARRATOR = "af_heart"       # ASPIRE's own voice, at normal speed, opens and closes the video
 NOTE = ("Recorded from the running system. The talk, the presenter's voice "
         "and every figure in it were made up for this demonstration.")
 

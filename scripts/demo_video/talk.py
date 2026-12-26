@@ -137,7 +137,7 @@ class Slide:
     # carries straight on, and the pauses between sentences are where a
     # description can go.
     lines: List[Tuple[str, float]] = field(default_factory=list)
-    lead_s: float = 1.0      # slide is up this long before the presenter speaks
+    lead_s: float = 1.2      # slide is up this long before the presenter speaks
     tail_s: float = 1.2      # and this long after the last sentence
 
     @property
@@ -148,52 +148,61 @@ class Slide:
 def talk() -> List[Slide]:
     return [
         Slide("title", slide_title(), [
-            ("Good afternoon everyone, and thank you for joining.", 0.6),
-            ("Today I want to walk you through our first year.", 0.6),
-            ("We will look at where people rode,", 0.35),
-            ("how the year unfolded,", 0.35),
-            ("and what we are planning next.", 0.7),
-            ("I will keep it short, so there is time for questions.", 0.8),
-        ], lead_s=1.5),
+            ("Good afternoon everyone, and thank you for joining.", 0.95),
+            ("Today I want to walk you through our first year.", 1.3),
+            ("We will look at where people rode, how the year unfolded, and what we are planning next.", 0.95),
+            ("I will keep it short, so there is time for questions.", 1.2),
+        ], lead_s=1.5, tail_s=1.6),
         Slide("districts", slide_districts(), [
-            ("So, let's start with where people rode.", 0.6),
-            ("Take a look at this chart.", 0.7),
-            ("As you can see,", 0.3),
-            ("this district is far ahead of the others,", 0.45),
-            ("and this one over here is well behind.", 0.7),
-            ("We think that gap comes down to one thing:", 0.4),
-            ("how close the stations are to each other.", 0.6),
-            ("Where the next station is a short walk away,", 0.35),
-            ("people ride.", 0.6),
-            ("Where it is a long walk,", 0.3),
-            ("they take the car.", 0.7),
-            ("So that is the first lesson of the year.", 0.8),
-        ]),
+            ("So, let's start with where people rode.", 0.95),
+            ("Take a look at this chart.", 1.4),
+            ("As you can see, this district is far ahead of the others, and this one over here is well behind.", 0.95),
+            ("We think that gap comes down to one thing: how close the stations are to each other.", 0.95),
+            ("Where the next station is a short walk away, people ride.", 0.95),
+            ("Where it is a long walk, they take the car.", 0.95),
+            ("So that is the first lesson of the year.", 1.2),
+        ], tail_s=1.6),
         Slide("months", slide_months(), [
-            ("Now look at how the year unfolded.", 0.6),
-            ("This is rides per month.", 0.7),
-            ("The shape of this line is what surprised us most.", 0.6),
-            ("It climbs steadily,", 0.35),
-            ("peaks right here in the middle,", 0.4),
-            ("and then falls away faster than we expected.", 0.7),
-            ("By the end of the year,", 0.3),
-            ("we are back where we started.", 0.6),
-            ("So the weather matters far more than we had assumed.", 0.6),
-            ("And that shapes everything we do next.", 0.8),
-        ]),
+            ("Now look at how the year unfolded.", 0.95),
+            ("This is rides per month.", 1.4),
+            ("The shape of this line is what surprised us most.", 0.95),
+            ("It climbs steadily, peaks right here in the middle, and then falls away faster than we expected.", 0.95),
+            ("By the end of the year, we are back where we started.", 0.95),
+            ("So the weather matters far more than we had assumed.", 0.95),
+            ("And that shapes everything we do next.", 1.2),
+        ], tail_s=1.6),
         Slide("plan", slide_plan(), [
-            ("Which brings me to the plan for next year.", 0.6),
-            ("There are three things on this list.", 0.7),
-            ("We are taking them in order,", 0.35),
-            ("and the first one is already funded.", 0.7),
-            ("The second should help with the hills,", 0.35),
-            ("and the third with the cold months.", 0.7),
-            ("If we get all three right,", 0.3),
-            ("I think the target at the bottom is realistic.", 0.8),
-            ("Thank you for listening.", 0.5),
-            ("I am happy to take questions.", 0.5),
+            ("Which brings me to the plan for next year.", 0.95),
+            ("There are three things on this list.", 1.4),
+            ("We are taking them in order, and the first one is already funded.", 0.95),
+            ("The second should help with the hills, and the third with the cold months.", 0.95),
+            ("If we get all three right, I think the target at the bottom is realistic.", 1.2),
+            ("Thank you for listening. I am happy to take questions.", 0.5),
         ], tail_s=2.0),
     ]
+
+
+# ── the presenter's voice ────────────────────────────────────────────────────
+# voice.py speaks every sentence once with an open voice model and keeps the
+# clips in voice/ (24 kHz mono WAV, named by a hash of the sentence).
+VOICE_DIR = Path(__file__).resolve().parent / "voice"
+
+
+def clip_path(sentence: str) -> Path:
+    import hashlib
+    return VOICE_DIR / (hashlib.sha1(sentence.encode()).hexdigest()[:16] + ".wav")
+
+
+def presenter_clip(sentence: str):
+    """The recorded clip for a sentence as int16 samples at 24 kHz, or None."""
+    import wave
+    import numpy as np
+    p = clip_path(sentence)
+    if not p.exists():
+        return None
+    with wave.open(str(p)) as w:
+        assert w.getframerate() == 24000 and w.getnchannels() == 1
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
 
 
 if __name__ == "__main__":

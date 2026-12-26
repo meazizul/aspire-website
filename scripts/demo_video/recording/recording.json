@@ -1,221 +1,151 @@
 {
  "sample_rate": 24000,
- "seconds": 122.36,
+ "seconds": 113.82,
  "voice_speed": 1.5,
- "talk_started": 2.09,
- "talk_seconds": 111.79,
+ "talk_started": 2.72,
+ "talk_seconds": 102.61,
  "slides": [
   {
    "n": 1,
    "name": "title",
-   "live_at": 2.09
+   "live_at": 2.72
   },
   {
    "n": 2,
    "name": "districts",
-   "live_at": 22.51
+   "live_at": 21.96
   },
   {
    "n": 3,
    "name": "months",
-   "live_at": 55.85
+   "live_at": 51.62
   },
   {
    "n": 4,
    "name": "plan",
-   "live_at": 84.8
+   "live_at": 79.2
   }
  ],
  "presenter": [
   {
    "text": "Good afternoon everyone, and thank you for joining.",
-   "start": 3.59,
-   "end": 6.69
+   "start": 4.22,
+   "end": 6.82
   },
   {
    "text": "Today I want to walk you through our first year.",
-   "start": 7.29,
-   "end": 9.95
+   "start": 7.77,
+   "end": 9.9
   },
   {
-   "text": "We will look at where people rode,",
-   "start": 10.55,
-   "end": 12.45
-  },
-  {
-   "text": "how the year unfolded,",
-   "start": 12.8,
-   "end": 14.49
-  },
-  {
-   "text": "and what we are planning next.",
-   "start": 14.84,
-   "end": 16.44
+   "text": "We will look at where people rode, how the year unfolded, and what we are planning next.",
+   "start": 11.2,
+   "end": 15.54
   },
   {
    "text": "I will keep it short, so there is time for questions.",
-   "start": 17.14,
-   "end": 20.51
+   "start": 16.49,
+   "end": 19.16
   },
   {
    "text": "So, let's start with where people rode.",
-   "start": 23.51,
-   "end": 25.77
+   "start": 23.16,
+   "end": 25.43
   },
   {
    "text": "Take a look at this chart.",
-   "start": 26.37,
-   "end": 28.01
+   "start": 26.38,
+   "end": 27.58
   },
   {
-   "text": "As you can see,",
-   "start": 28.71,
-   "end": 29.97
+   "text": "As you can see, this district is far ahead of the others, and this one over here is well behind.",
+   "start": 28.98,
+   "end": 33.89
   },
   {
-   "text": "this district is far ahead of the others,",
-   "start": 30.27,
-   "end": 32.75
+   "text": "We think that gap comes down to one thing: how close the stations are to each other.",
+   "start": 34.84,
+   "end": 38.86
   },
   {
-   "text": "and this one over here is well behind.",
-   "start": 33.2,
-   "end": 35.73
+   "text": "Where the next station is a short walk away, people ride.",
+   "start": 39.81,
+   "end": 42.72
   },
   {
-   "text": "We think that gap comes down to one thing:",
-   "start": 36.43,
-   "end": 38.91
-  },
-  {
-   "text": "how close the stations are to each other.",
-   "start": 39.31,
-   "end": 41.78
-  },
-  {
-   "text": "Where the next station is a short walk away,",
-   "start": 42.38,
-   "end": 45.2
-  },
-  {
-   "text": "people ride.",
-   "start": 45.55,
-   "end": 46.72
-  },
-  {
-   "text": "Where it is a long walk,",
-   "start": 47.32,
-   "end": 49.03
-  },
-  {
-   "text": "they take the car.",
-   "start": 49.33,
-   "end": 50.69
+   "text": "Where it is a long walk, they take the car.",
+   "start": 43.67,
+   "end": 45.81
   },
   {
    "text": "So that is the first lesson of the year.",
-   "start": 51.39,
-   "end": 53.85
+   "start": 46.76,
+   "end": 48.82
   },
   {
    "text": "Now look at how the year unfolded.",
-   "start": 56.85,
-   "end": 58.96
+   "start": 52.82,
+   "end": 54.54
   },
   {
    "text": "This is rides per month.",
-   "start": 59.56,
-   "end": 61.29
+   "start": 55.49,
+   "end": 56.73
   },
   {
    "text": "The shape of this line is what surprised us most.",
-   "start": 61.99,
-   "end": 65.04
+   "start": 58.13,
+   "end": 60.63
   },
   {
-   "text": "It climbs steadily,",
-   "start": 65.64,
-   "end": 67.11
+   "text": "It climbs steadily, peaks right here in the middle, and then falls away faster than we expected.",
+   "start": 61.58,
+   "end": 66.63
   },
   {
-   "text": "peaks right here in the middle,",
-   "start": 67.46,
-   "end": 69.0
-  },
-  {
-   "text": "and then falls away faster than we expected.",
-   "start": 69.4,
-   "end": 72.11
-  },
-  {
-   "text": "By the end of the year,",
-   "start": 72.81,
-   "end": 74.19
-  },
-  {
-   "text": "we are back where we started.",
-   "start": 74.49,
-   "end": 76.37
+   "text": "By the end of the year, we are back where we started.",
+   "start": 67.58,
+   "end": 69.89
   },
   {
    "text": "So the weather matters far more than we had assumed.",
-   "start": 76.97,
-   "end": 79.83
+   "start": 70.84,
+   "end": 73.49
   },
   {
    "text": "And that shapes everything we do next.",
-   "start": 80.43,
-   "end": 82.8
+   "start": 74.44,
+   "end": 76.4
   },
   {
    "text": "Which brings me to the plan for next year.",
-   "start": 85.8,
-   "end": 88.23
+   "start": 80.4,
+   "end": 82.24
   },
   {
    "text": "There are three things on this list.",
-   "start": 88.83,
-   "end": 90.77
+   "start": 83.19,
+   "end": 84.98
   },
   {
-   "text": "We are taking them in order,",
-   "start": 91.47,
-   "end": 93.33
+   "text": "We are taking them in order, and the first one is already funded.",
+   "start": 86.38,
+   "end": 89.45
   },
   {
-   "text": "and the first one is already funded.",
-   "start": 93.68,
-   "end": 95.92
+   "text": "The second should help with the hills, and the third with the cold months.",
+   "start": 90.4,
+   "end": 94.17
   },
   {
-   "text": "The second should help with the hills,",
-   "start": 96.62,
-   "end": 98.45
+   "text": "If we get all three right, I think the target at the bottom is realistic.",
+   "start": 95.12,
+   "end": 98.85
   },
   {
-   "text": "and the third with the cold months.",
-   "start": 98.8,
-   "end": 100.81
-  },
-  {
-   "text": "If we get all three right,",
-   "start": 101.51,
-   "end": 103.19
-  },
-  {
-   "text": "I think the target at the bottom is realistic.",
-   "start": 103.49,
-   "end": 106.52
-  },
-  {
-   "text": "Thank you for listening.",
-   "start": 107.32,
-   "end": 108.77
-  },
-  {
-   "text": "I am happy to take questions.",
-   "start": 109.27,
-   "end": 111.38
+   "text": "Thank you for listening. I am happy to take questions.",
+   "start": 100.05,
+   "end": 102.83
   }
  ],
  "events": [
@@ -228,19 +158,19 @@
    "slide": 1,
    "trigger": "pause",
    "overlay": false,
-   "at": 10.08,
-   "heard_at": 10.08
+   "at": 10.06,
+   "heard_at": 10.06
   },
   {
    "e": "said",
    "t": "ev",
-   "behind": 4.42,
+   "behind": 4.43,
    "kind": "description",
    "slide": 1,
    "seconds": 4.44,
    "interrupted": false,
-   "at": 14.52,
-   "heard_at": 14.52
+   "at": 14.5,
+   "heard_at": 14.5
   },
   {
    "e": "say",
@@ -251,19 +181,19 @@
    "slide": 2,
    "trigger": "pause",
    "overlay": false,
-   "at": 28.1,
-   "heard_at": 28.1
+   "at": 27.86,
+   "heard_at": 27.86
   },
   {
    "e": "said",
    "t": "ev",
-   "behind": 9.24,
+   "behind": 9.25,
    "kind": "description",
    "slide": 2,
    "seconds": 9.11,
    "interrupted": false,
-   "at": 37.22,
-   "heard_at": 37.22
+   "at": 37.0,
+   "heard_at": 37.0
   },
   {
    "e": "say",
@@ -274,8 +204,8 @@
    "slide": 3,
    "trigger": "pause",
    "overlay": false,
-   "at": 62.06,
-   "heard_at": 62.06
+   "at": 57.82,
+   "heard_at": 57.82
   },
   {
    "e": "said",
@@ -285,31 +215,31 @@
    "slide": 3,
    "seconds": 8.32,
    "interrupted": false,
-   "at": 70.38,
-   "heard_at": 70.38
+   "at": 66.14,
+   "heard_at": 66.14
   },
   {
    "e": "say",
    "t": "ev",
-   "behind": 0.13,
+   "behind": 0.11,
    "kind": "description",
    "text": "Slide 4. Plan for 2027. Three initiatives: 40 new stations, 300 electric bikes, and half-price winter pass, targeting 200,000 rides in 2027.",
    "slide": 4,
    "trigger": "pause",
    "overlay": false,
-   "at": 91.06,
-   "heard_at": 91.06
+   "at": 85.32,
+   "heard_at": 85.32
   },
   {
    "e": "said",
    "t": "ev",
-   "behind": 8.78,
+   "behind": 8.76,
    "kind": "description",
    "slide": 4,
    "seconds": 8.64,
    "interrupted": false,
-   "at": 99.72,
-   "heard_at": 99.72
+   "at": 93.98,
+   "heard_at": 93.98
   }
  ],
  "states": [
@@ -352,14 +282,14 @@
    "at": 2.5,
    "mode": "live",
    "behind": 0.0,
-   "rate": 1.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 3.0,
    "mode": "live",
    "behind": 0.0,
-   "rate": 1.0,
+   "rate": 0.95,
    "speaking": ""
   },
   {
@@ -518,100 +448,100 @@
   },
   {
    "at": 14.5,
-   "mode": "speaking",
+   "mode": "catching_up",
    "behind": 4.4,
    "rate": 1.0,
-   "speaking": "description"
+   "speaking": ""
   },
   {
    "at": 15.0,
    "mode": "catching_up",
-   "behind": 3.9,
-   "rate": 1.38,
+   "behind": 3.3,
+   "rate": 1.41,
    "speaking": ""
   },
   {
    "at": 15.5,
-   "mode": "catching_up",
-   "behind": 3.6,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 16.0,
-   "mode": "catching_up",
-   "behind": 3.4,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 16.5,
    "mode": "catching_up",
    "behind": 3.1,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 17.0,
+   "at": 16.0,
    "mode": "catching_up",
    "behind": 2.8,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 17.5,
+   "at": 16.5,
+   "mode": "catching_up",
+   "behind": 2.6,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 17.0,
    "mode": "catching_up",
    "behind": 2.3,
    "rate": 1.5,
    "speaking": ""
   },
   {
+   "at": 17.5,
+   "mode": "catching_up",
+   "behind": 2.1,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
    "at": 18.0,
    "mode": "catching_up",
-   "behind": 2.0,
-   "rate": 1.5,
+   "behind": 1.2,
+   "rate": 1.33,
    "speaking": ""
   },
   {
    "at": 18.5,
    "mode": "catching_up",
-   "behind": 1.3,
-   "rate": 1.38,
+   "behind": 1.0,
+   "rate": 1.29,
    "speaking": ""
   },
   {
    "at": 19.0,
    "mode": "catching_up",
-   "behind": 1.1,
-   "rate": 1.31,
+   "behind": 0.9,
+   "rate": 1.25,
    "speaking": ""
   },
   {
    "at": 19.5,
    "mode": "catching_up",
-   "behind": 1.0,
-   "rate": 1.27,
-   "speaking": ""
-  },
-  {
-   "at": 20.0,
-   "mode": "catching_up",
-   "behind": 0.9,
-   "rate": 1.24,
-   "speaking": ""
-  },
-  {
-   "at": 20.5,
-   "mode": "catching_up",
-   "behind": 0.7,
+   "behind": 0.8,
    "rate": 1.21,
    "speaking": ""
   },
   {
+   "at": 20.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.19,
+   "speaking": ""
+  },
+  {
+   "at": 20.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
    "at": 21.0,
-   "mode": "catching_up",
-   "behind": 0.7,
-   "rate": 1.18,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
    "speaking": ""
   },
   {
@@ -707,169 +637,169 @@
   },
   {
    "at": 28.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 0.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 28.5,
    "mode": "speaking",
-   "behind": 0.5,
+   "behind": 0.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 29.0,
    "mode": "speaking",
-   "behind": 1.0,
+   "behind": 1.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 29.5,
    "mode": "speaking",
-   "behind": 1.5,
+   "behind": 1.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 30.0,
    "mode": "speaking",
-   "behind": 2.0,
+   "behind": 2.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 30.5,
    "mode": "speaking",
-   "behind": 2.5,
+   "behind": 2.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 31.0,
    "mode": "speaking",
-   "behind": 3.0,
+   "behind": 3.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 31.5,
    "mode": "speaking",
-   "behind": 3.5,
+   "behind": 3.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 32.0,
    "mode": "speaking",
-   "behind": 4.0,
+   "behind": 4.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 32.5,
    "mode": "speaking",
-   "behind": 4.5,
+   "behind": 4.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 33.0,
    "mode": "speaking",
-   "behind": 5.0,
+   "behind": 5.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 33.5,
    "mode": "speaking",
-   "behind": 5.5,
+   "behind": 5.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 34.0,
    "mode": "speaking",
-   "behind": 6.0,
+   "behind": 6.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 34.5,
    "mode": "speaking",
-   "behind": 6.5,
+   "behind": 6.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 35.0,
    "mode": "speaking",
-   "behind": 7.0,
+   "behind": 7.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 35.5,
    "mode": "speaking",
-   "behind": 7.5,
+   "behind": 7.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 36.0,
    "mode": "speaking",
-   "behind": 8.0,
+   "behind": 8.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 36.5,
    "mode": "speaking",
-   "behind": 8.5,
+   "behind": 8.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 37.0,
-   "mode": "speaking",
-   "behind": 9.0,
+   "mode": "catching_up",
+   "behind": 9.3,
    "rate": 1.0,
-   "speaking": "description"
+   "speaking": ""
   },
   {
    "at": 37.5,
    "mode": "catching_up",
-   "behind": 8.5,
-   "rate": 1.23,
+   "behind": 8.0,
+   "rate": 1.41,
    "speaking": ""
   },
   {
    "at": 38.0,
    "mode": "catching_up",
-   "behind": 8.3,
+   "behind": 7.8,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 38.5,
    "mode": "catching_up",
-   "behind": 7.9,
+   "behind": 7.5,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 39.0,
    "mode": "catching_up",
-   "behind": 7.7,
+   "behind": 7.3,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 39.5,
    "mode": "catching_up",
-   "behind": 7.4,
+   "behind": 7.0,
    "rate": 1.5,
    "speaking": ""
   },
@@ -883,70 +813,70 @@
   {
    "at": 40.5,
    "mode": "catching_up",
-   "behind": 6.6,
+   "behind": 6.5,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 41.0,
    "mode": "catching_up",
-   "behind": 6.3,
+   "behind": 5.6,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 41.5,
    "mode": "catching_up",
-   "behind": 6.1,
+   "behind": 5.4,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 42.0,
    "mode": "catching_up",
-   "behind": 5.3,
+   "behind": 5.1,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 42.5,
    "mode": "catching_up",
-   "behind": 5.0,
+   "behind": 4.9,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 43.0,
    "mode": "catching_up",
-   "behind": 4.8,
+   "behind": 4.6,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 43.5,
    "mode": "catching_up",
-   "behind": 4.5,
+   "behind": 3.7,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 44.0,
    "mode": "catching_up",
-   "behind": 4.0,
+   "behind": 3.4,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 44.5,
    "mode": "catching_up",
-   "behind": 3.8,
+   "behind": 3.2,
    "rate": 1.5,
    "speaking": ""
   },
   {
    "at": 45.0,
    "mode": "catching_up",
-   "behind": 3.5,
+   "behind": 2.9,
    "rate": 1.5,
    "speaking": ""
   },
@@ -960,57 +890,57 @@
   {
    "at": 46.0,
    "mode": "catching_up",
-   "behind": 2.5,
-   "rate": 1.5,
+   "behind": 1.7,
+   "rate": 1.49,
    "speaking": ""
   },
   {
    "at": 46.5,
    "mode": "catching_up",
-   "behind": 2.2,
-   "rate": 1.5,
+   "behind": 1.5,
+   "rate": 1.42,
    "speaking": ""
   },
   {
    "at": 47.0,
    "mode": "catching_up",
-   "behind": 2.0,
-   "rate": 1.5,
+   "behind": 1.3,
+   "rate": 1.36,
    "speaking": ""
   },
   {
    "at": 47.5,
-   "mode": "catching_up",
-   "behind": 1.5,
-   "rate": 1.41,
-   "speaking": ""
-  },
-  {
-   "at": 48.0,
-   "mode": "catching_up",
-   "behind": 0.7,
-   "rate": 1.35,
-   "speaking": ""
-  },
-  {
-   "at": 48.5,
-   "mode": "catching_up",
-   "behind": 0.6,
-   "rate": 1.17,
-   "speaking": ""
-  },
-  {
-   "at": 49.0,
    "mode": "catching_up",
    "behind": 0.5,
    "rate": 1.14,
    "speaking": ""
   },
   {
-   "at": 49.5,
+   "at": 48.0,
    "mode": "catching_up",
    "behind": 0.5,
    "rate": 1.12,
+   "speaking": ""
+  },
+  {
+   "at": 48.5,
+   "mode": "catching_up",
+   "behind": 0.4,
+   "rate": 1.1,
+   "speaking": ""
+  },
+  {
+   "at": 49.0,
+   "mode": "catching_up",
+   "behind": 0.3,
+   "rate": 1.09,
+   "speaking": ""
+  },
+  {
+   "at": 49.5,
+   "mode": "live",
+   "behind": 0.3,
+   "rate": 1.08,
    "speaking": ""
   },
   {
@@ -1127,359 +1057,359 @@
   },
   {
    "at": 58.0,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 0.5,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 58.5,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 1.0,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 59.0,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 1.5,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 59.5,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 2.0,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 60.0,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 2.5,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 60.5,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 3.0,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 61.0,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 3.5,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 61.5,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 4.0,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 62.0,
-   "mode": "live",
-   "behind": 0.3,
+   "mode": "speaking",
+   "behind": 4.5,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 62.5,
    "mode": "speaking",
-   "behind": 0.7,
+   "behind": 5.0,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 63.0,
    "mode": "speaking",
-   "behind": 1.2,
+   "behind": 5.5,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 63.5,
    "mode": "speaking",
-   "behind": 1.7,
+   "behind": 6.0,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 64.0,
    "mode": "speaking",
-   "behind": 2.2,
+   "behind": 6.5,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 64.5,
    "mode": "speaking",
-   "behind": 2.7,
+   "behind": 7.0,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 65.0,
    "mode": "speaking",
-   "behind": 3.2,
+   "behind": 7.5,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 65.5,
    "mode": "speaking",
-   "behind": 3.7,
+   "behind": 8.0,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 66.0,
    "mode": "speaking",
-   "behind": 4.2,
+   "behind": 8.5,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 66.5,
-   "mode": "speaking",
-   "behind": 4.7,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 8.1,
+   "rate": 1.29,
+   "speaking": ""
   },
   {
    "at": 67.0,
-   "mode": "speaking",
-   "behind": 5.2,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 7.8,
+   "rate": 1.5,
+   "speaking": ""
   },
   {
    "at": 67.5,
-   "mode": "speaking",
-   "behind": 5.7,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 68.0,
-   "mode": "speaking",
-   "behind": 6.2,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 68.5,
-   "mode": "speaking",
-   "behind": 6.7,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 69.0,
-   "mode": "speaking",
-   "behind": 7.2,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 69.5,
-   "mode": "speaking",
-   "behind": 7.7,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 70.0,
-   "mode": "speaking",
-   "behind": 8.2,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 70.5,
-   "mode": "catching_up",
-   "behind": 8.5,
-   "rate": 1.1,
-   "speaking": ""
-  },
-  {
-   "at": 71.0,
-   "mode": "catching_up",
-   "behind": 8.3,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 71.5,
-   "mode": "catching_up",
-   "behind": 8.1,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 72.0,
-   "mode": "catching_up",
-   "behind": 7.9,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 72.5,
    "mode": "catching_up",
    "behind": 7.6,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 73.0,
+   "at": 68.0,
    "mode": "catching_up",
-   "behind": 7.0,
+   "behind": 7.3,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 73.5,
+   "at": 68.5,
    "mode": "catching_up",
-   "behind": 6.7,
+   "behind": 6.4,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 74.0,
+   "at": 69.0,
    "mode": "catching_up",
    "behind": 6.2,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 74.5,
+   "at": 69.5,
    "mode": "catching_up",
-   "behind": 6.0,
+   "behind": 5.9,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 75.0,
+   "at": 70.0,
    "mode": "catching_up",
-   "behind": 5.5,
+   "behind": 5.7,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 75.5,
+   "at": 70.5,
+   "mode": "catching_up",
+   "behind": 5.4,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 71.0,
    "mode": "catching_up",
    "behind": 5.2,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 76.0,
+   "at": 71.5,
    "mode": "catching_up",
-   "behind": 5.0,
+   "behind": 4.9,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 76.5,
-   "mode": "catching_up",
-   "behind": 4.7,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 77.0,
+   "at": 72.0,
    "mode": "catching_up",
    "behind": 4.0,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 77.5,
+   "at": 72.5,
    "mode": "catching_up",
    "behind": 3.8,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 78.0,
+   "at": 73.0,
    "mode": "catching_up",
-   "behind": 3.4,
+   "behind": 3.5,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 78.5,
+   "at": 73.5,
    "mode": "catching_up",
-   "behind": 3.1,
+   "behind": 2.6,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 79.0,
+   "at": 74.0,
    "mode": "catching_up",
-   "behind": 2.9,
+   "behind": 2.3,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 79.5,
+   "at": 74.5,
    "mode": "catching_up",
    "behind": 2.1,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 80.0,
+   "at": 75.0,
    "mode": "catching_up",
    "behind": 1.9,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 80.5,
+   "at": 75.5,
    "mode": "catching_up",
-   "behind": 1.6,
-   "rate": 1.45,
+   "behind": 1.0,
+   "rate": 1.27,
    "speaking": ""
   },
   {
-   "at": 81.0,
-   "mode": "catching_up",
-   "behind": 1.4,
-   "rate": 1.4,
-   "speaking": ""
-  },
-  {
-   "at": 81.5,
+   "at": 76.0,
    "mode": "catching_up",
    "behind": 0.8,
-   "rate": 1.24,
+   "rate": 1.23,
    "speaking": ""
   },
   {
-   "at": 82.0,
+   "at": 76.5,
    "mode": "catching_up",
    "behind": 0.7,
    "rate": 1.2,
    "speaking": ""
   },
   {
-   "at": 82.5,
+   "at": 77.0,
    "mode": "catching_up",
-   "behind": 0.7,
+   "behind": 0.6,
    "rate": 1.18,
    "speaking": ""
   },
   {
+   "at": 77.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 78.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 78.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 79.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 79.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 80.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 80.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 81.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 81.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 82.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 82.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
    "at": 83.0,
-   "mode": "catching_up",
-   "behind": 0.6,
-   "rate": 1.15,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
    "speaking": ""
   },
   {
@@ -1512,517 +1442,398 @@
   },
   {
    "at": 85.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 0.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 86.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 0.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 86.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 1.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 87.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 1.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 87.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 2.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 88.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 2.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 88.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 3.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 89.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 3.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 89.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 4.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 90.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 4.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 90.5,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 5.3,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 91.0,
-   "mode": "live",
-   "behind": 0.1,
+   "mode": "speaking",
+   "behind": 5.8,
    "rate": 1.0,
-   "speaking": ""
+   "speaking": "description"
   },
   {
    "at": 91.5,
    "mode": "speaking",
-   "behind": 0.6,
+   "behind": 6.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 92.0,
    "mode": "speaking",
-   "behind": 1.1,
+   "behind": 6.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 92.5,
    "mode": "speaking",
-   "behind": 1.6,
+   "behind": 7.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 93.0,
    "mode": "speaking",
-   "behind": 2.1,
+   "behind": 7.8,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 93.5,
    "mode": "speaking",
-   "behind": 2.6,
+   "behind": 8.3,
    "rate": 1.0,
    "speaking": "description"
   },
   {
    "at": 94.0,
-   "mode": "speaking",
-   "behind": 3.1,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 7.7,
+   "rate": 1.02,
+   "speaking": ""
   },
   {
    "at": 94.5,
-   "mode": "speaking",
-   "behind": 3.6,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 7.6,
+   "rate": 1.42,
+   "speaking": ""
   },
   {
    "at": 95.0,
-   "mode": "speaking",
-   "behind": 4.1,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 7.4,
+   "rate": 1.5,
+   "speaking": ""
   },
   {
    "at": 95.5,
-   "mode": "speaking",
-   "behind": 4.6,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 7.1,
+   "rate": 1.5,
+   "speaking": ""
   },
   {
    "at": 96.0,
-   "mode": "speaking",
-   "behind": 5.1,
-   "rate": 1.0,
-   "speaking": "description"
+   "mode": "catching_up",
+   "behind": 6.9,
+   "rate": 1.5,
+   "speaking": ""
   },
   {
    "at": 96.5,
-   "mode": "speaking",
-   "behind": 5.6,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 97.0,
-   "mode": "speaking",
-   "behind": 6.1,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 97.5,
-   "mode": "speaking",
-   "behind": 6.6,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 98.0,
-   "mode": "speaking",
-   "behind": 7.1,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 98.5,
-   "mode": "speaking",
-   "behind": 7.6,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 99.0,
-   "mode": "speaking",
-   "behind": 8.1,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 99.5,
-   "mode": "speaking",
-   "behind": 8.6,
-   "rate": 1.0,
-   "speaking": "description"
-  },
-  {
-   "at": 100.0,
-   "mode": "catching_up",
-   "behind": 8.2,
-   "rate": 1.23,
-   "speaking": ""
-  },
-  {
-   "at": 100.5,
-   "mode": "catching_up",
-   "behind": 8.0,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 101.0,
-   "mode": "catching_up",
-   "behind": 7.8,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 101.5,
-   "mode": "catching_up",
-   "behind": 7.2,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 102.0,
-   "mode": "catching_up",
-   "behind": 7.0,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 102.5,
-   "mode": "catching_up",
-   "behind": 6.7,
-   "rate": 1.5,
-   "speaking": ""
-  },
-  {
-   "at": 103.0,
    "mode": "catching_up",
    "behind": 6.0,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 103.5,
+   "at": 97.0,
    "mode": "catching_up",
-   "behind": 5.8,
+   "behind": 5.7,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 104.0,
+   "at": 97.5,
    "mode": "catching_up",
    "behind": 5.5,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 104.5,
+   "at": 98.0,
    "mode": "catching_up",
-   "behind": 5.1,
+   "behind": 5.2,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 105.0,
+   "at": 98.5,
    "mode": "catching_up",
-   "behind": 4.8,
+   "behind": 5.0,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 105.5,
+   "at": 99.0,
    "mode": "catching_up",
-   "behind": 4.6,
+   "behind": 4.7,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 106.0,
+   "at": 99.5,
    "mode": "catching_up",
    "behind": 3.8,
    "rate": 1.5,
    "speaking": ""
   },
   {
-   "at": 106.5,
+   "at": 100.0,
    "mode": "catching_up",
-   "behind": 3.6,
+   "behind": 3.5,
    "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 100.5,
+   "mode": "catching_up",
+   "behind": 3.3,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 101.0,
+   "mode": "catching_up",
+   "behind": 3.0,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 101.5,
+   "mode": "catching_up",
+   "behind": 2.8,
+   "rate": 1.5,
+   "speaking": ""
+  },
+  {
+   "at": 102.0,
+   "mode": "catching_up",
+   "behind": 1.6,
+   "rate": 1.46,
+   "speaking": ""
+  },
+  {
+   "at": 102.5,
+   "mode": "catching_up",
+   "behind": 1.4,
+   "rate": 1.4,
+   "speaking": ""
+  },
+  {
+   "at": 103.0,
+   "mode": "catching_up",
+   "behind": 1.2,
+   "rate": 1.34,
+   "speaking": ""
+  },
+  {
+   "at": 103.5,
+   "mode": "catching_up",
+   "behind": 1.1,
+   "rate": 1.3,
+   "speaking": ""
+  },
+  {
+   "at": 104.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.14,
+   "speaking": ""
+  },
+  {
+   "at": 104.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 105.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 105.5,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 106.0,
+   "mode": "live",
+   "behind": 0.1,
+   "rate": 1.0,
+   "speaking": ""
+  },
+  {
+   "at": 106.5,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 107.0,
-   "mode": "catching_up",
-   "behind": 3.1,
-   "rate": 1.5,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 107.5,
-   "mode": "catching_up",
-   "behind": 2.9,
-   "rate": 1.5,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 108.0,
-   "mode": "catching_up",
-   "behind": 2.6,
-   "rate": 1.5,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 108.5,
-   "mode": "catching_up",
-   "behind": 2.4,
-   "rate": 1.5,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 109.0,
-   "mode": "catching_up",
-   "behind": 1.5,
-   "rate": 1.43,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 0.95,
    "speaking": ""
   },
   {
    "at": 109.5,
-   "mode": "catching_up",
-   "behind": 1.3,
-   "rate": 1.38,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 110.0,
-   "mode": "catching_up",
-   "behind": 0.7,
-   "rate": 1.27,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 1.0,
    "speaking": ""
   },
   {
    "at": 110.5,
-   "mode": "catching_up",
-   "behind": 0.6,
-   "rate": 1.17,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 111.0,
-   "mode": "catching_up",
-   "behind": 0.5,
-   "rate": 1.15,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 111.5,
-   "mode": "catching_up",
-   "behind": 0.5,
-   "rate": 1.12,
+   "mode": "live",
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 112.0,
    "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 112.5,
    "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 113.0,
    "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
+   "behind": 0.0,
+   "rate": 0.93,
    "speaking": ""
   },
   {
    "at": 113.5,
-   "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 114.0,
-   "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 114.5,
-   "mode": "live",
-   "behind": 0.1,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 115.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 115.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 116.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 116.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 117.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.94,
-   "speaking": ""
-  },
-  {
-   "at": 117.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 118.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 1.0,
-   "speaking": ""
-  },
-  {
-   "at": 118.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 119.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 119.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 120.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 120.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 121.0,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 121.5,
-   "mode": "live",
-   "behind": 0.0,
-   "rate": 0.93,
-   "speaking": ""
-  },
-  {
-   "at": 122.0,
    "mode": "live",
    "behind": 0.0,
    "rate": 0.93,

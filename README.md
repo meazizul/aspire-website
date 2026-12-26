@@ -113,23 +113,30 @@ into real silences.
 ## Rebuilding the demonstration video
 
 `site/video/aspire-demo.mp4` is a recording of the real system on a made-up talk. The
-talk (four slides drawn with Pillow, a presenter script spoken by a Kokoro voice) is in
+talk (four slides drawn with Pillow and a presenter script) is in
 `scripts/demo_video/talk.py`; "Riverton" and every figure in it are invented so that no
 real lecture or person is recorded.
 
-1. **Record.** The talk is played into a running ASPIRE server exactly as the sharing
+1. **Voice.** `voice.py` speaks each presenter sentence with Chatterbox (Resemble AI,
+   MIT license), an open voice model that runs on this computer, using the model's own
+   built-in voice. It makes several takes of each sentence, checks every take with a
+   speech recognizer, and keeps a correct one with a calm pace in `voice/` (not
+   committed). It needs its own environment because it pins its own torch:
+   `python3.13 -m venv .venv-voice && .venv-voice/bin/pip install chatterbox-tts==0.1.7
+   faster-whisper "setuptools<81"`. The first run downloads about 3.2 GB.
+2. **Record.** The talk is played into a running ASPIRE server exactly as the sharing
    page would send it, and one listener's sound and events are saved. This step needs
    the ASPIRE code and its API key, and lives with that code
    (`tests/record_demo.py talk.py out_dir`). Its output for the published video is kept
    in `scripts/demo_video/recording/`: `heard.flac` (what the listener received) and
    `recording.json` (slide changes, each description with its start and end, and the
    listener's distance behind live twice a second).
-2. **Align.** `align.py` runs a speech recognizer over the recording to find when each
+3. **Align.** `align.py` runs a speech recognizer over the recording to find when each
    presenter sentence is heard, and writes `captions.json`. It also reports how many of
    the script's words are in the recording (262 of 262 for the published video).
-3. **Render.** `render.py` draws the frames and encodes the video with ffmpeg. The sound
+4. **Render.** `render.py` draws the frames and encodes the video with ffmpeg. The sound
    of the main part is the recording, changed only in overall loudness; the opening and
-   closing narration is added.
+   closing narration (Kokoro, the voice ASPIRE describes slides with) is added.
 
 ```bash
 cd scripts/demo_video

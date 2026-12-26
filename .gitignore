@@ -3,3 +3,5 @@
 *.aiff
 node_modules/
 __pycache__/
+.venv*/
+scripts/demo_video/voice/
