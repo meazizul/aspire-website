@@ -2,3 +2,4 @@
 *.wav
 *.aiff
 node_modules/
+__pycache__/
